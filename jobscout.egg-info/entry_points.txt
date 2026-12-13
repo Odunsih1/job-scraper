@@ -1,0 +1,2 @@
+[console_scripts]
+jobscout = jobscout.cli:app
